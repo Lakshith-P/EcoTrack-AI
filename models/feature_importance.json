@@ -1,0 +1,87 @@
+[
+  {
+    "feature": "lag_1",
+    "importance_mean": 0.38373799057921504,
+    "importance_std": 0.003066112804187215
+  },
+  {
+    "feature": "hour",
+    "importance_mean": 0.06538519368826058,
+    "importance_std": 0.002044318924053029
+  },
+  {
+    "feature": "lag_168",
+    "importance_mean": 0.013155363435794673,
+    "importance_std": 0.0004173039154814338
+  },
+  {
+    "feature": "lag_2",
+    "importance_mean": 0.01230001584857369,
+    "importance_std": 0.0001954115509612481
+  },
+  {
+    "feature": "dayofweek",
+    "importance_mean": 0.0061731916360158,
+    "importance_std": 0.00035610418571946654
+  },
+  {
+    "feature": "lag_24",
+    "importance_mean": 0.004942788965979605,
+    "importance_std": 0.0010436371448978824
+  },
+  {
+    "feature": "roll_6",
+    "importance_mean": 0.0034104182678021955,
+    "importance_std": 5.708452733418894e-05
+  },
+  {
+    "feature": "roll_3",
+    "importance_mean": 0.0033908840562653455,
+    "importance_std": 0.00019611050231977406
+  },
+  {
+    "feature": "lag_48",
+    "importance_mean": 0.0031785357715153526,
+    "importance_std": 0.0010842877492921207
+  },
+  {
+    "feature": "lag_3",
+    "importance_mean": 0.0028582970865114556,
+    "importance_std": 0.0001602432310553971
+  },
+  {
+    "feature": "roll_12",
+    "importance_mean": 0.0015169581407876904,
+    "importance_std": 4.1456880604134586e-05
+  },
+  {
+    "feature": "roll_24",
+    "importance_mean": 0.0009609665702954481,
+    "importance_std": 0.0002570739627911568
+  },
+  {
+    "feature": "month",
+    "importance_mean": 0.0006093322271393808,
+    "importance_std": 5.022618511553059e-05
+  },
+  {
+    "feature": "roll_168",
+    "importance_mean": 0.0002406359224110255,
+    "importance_std": 0.0003729092500032864
+  },
+  {
+    "feature": "is_weekend",
+    "importance_mean": 0.00019596285281177814,
+    "importance_std": 6.395793290608974e-05
+  },
+  {
+    "feature": "day",
+    "importance_mean": 0.00015097770007136782,
+    "importance_std": 0.00017290805846779586
+  },
+  {
+    "feature": "year",
+    "importance_mean": 3.700743415417188e-17,
+    "importance_std": 2.6168207644729584e-17
+  }
+]

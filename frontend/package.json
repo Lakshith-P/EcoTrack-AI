@@ -1,0 +1,9 @@
+{
+  "name": "ecotrack-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "vite --host 127.0.0.1", "build": "tsc -b && vite build", "preview": "vite preview"},
+  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "latest", "react-dom": "latest", "recharts": "latest", "lucide-react": "latest", "@react-three/fiber": "latest", "three": "latest", "@types/react": "latest", "@types/react-dom": "latest", "@types/node": "latest", "@types/three": "latest"},
+  "devDependencies": {}
+}

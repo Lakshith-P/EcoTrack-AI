@@ -1,0 +1,218 @@
+{
+  "selected_model": "Stacking Regressor",
+  "validation": {
+    "Persistence (previous hour)": {
+      "mae": 0.4643148752862997,
+      "rmse": 0.6921227022726464,
+      "r2": 0.39795139543370206
+    },
+    "Linear Regression": {
+      "mae": 0.4185328824017335,
+      "rmse": 0.5868019078087042,
+      "r2": 0.5672387177254723
+    },
+    "HistGradientBoosting": {
+      "mae": 0.36770748244642926,
+      "rmse": 0.5340246120908274,
+      "r2": 0.6415835688833786
+    },
+    "Random Forest": {
+      "mae": 0.3746619353933171,
+      "rmse": 0.5440102185507055,
+      "r2": 0.6280543537197194
+    },
+    "Extra Trees": {
+      "mae": 0.37509798793280835,
+      "rmse": 0.539476798270889,
+      "r2": 0.6342276206954768
+    },
+    "AdaBoost": {
+      "mae": 0.797810281699528,
+      "rmse": 0.8996151883342252,
+      "r2": -0.017135758816155144
+    },
+    "Gradient Boosting": {
+      "mae": 0.3912733761879213,
+      "rmse": 0.557276886174654,
+      "r2": 0.6096920245979538
+    },
+    "Voting Regressor": {
+      "mae": 0.3718981662192066,
+      "rmse": 0.5370869581965589,
+      "r2": 0.6374611288372249
+    },
+    "Stacking Regressor": {
+      "mae": 0.3640004145053053,
+      "rmse": 0.5337052175122182,
+      "r2": 0.6420121709697206
+    },
+    "Tuned HistGradientBoosting": {
+      "mae": 0.36943206933391226,
+      "rmse": 0.5355636017534913,
+      "r2": 0.6395147728445519
+    }
+  },
+  "test": {
+    "mae": 0.31417198428258725,
+    "rmse": 0.46152043917758034,
+    "r2": 0.5760576019939969
+  },
+  "cross_validation": {
+    "mae_mean": 0.3762822067578857,
+    "mae_std": 0.0455891668821852,
+    "folds": [
+      {
+        "mae": 0.4407496492114234,
+        "rmse": 0.6461546180501688,
+        "r2": 0.6008528446339707
+      },
+      {
+        "mae": 0.3447694939516297,
+        "rmse": 0.5193892975788504,
+        "r2": 0.6266441623559622
+      },
+      {
+        "mae": 0.34332747711060396,
+        "rmse": 0.5077217451727583,
+        "r2": 0.6142802556774403
+      }
+    ]
+  },
+  "best_parameters": {
+    "model__max_leaf_nodes": 15,
+    "model__max_iter": 80,
+    "model__learning_rate": 0.12,
+    "model__l2_regularization": 4.0
+  },
+  "validation_error_correlation": {
+    "Persistence (previous hour)": {
+      "Persistence (previous hour)": 1.0,
+      "Linear Regression": 0.8715,
+      "HistGradientBoosting": 0.7727,
+      "Random Forest": 0.7656,
+      "Extra Trees": 0.7815,
+      "AdaBoost": 0.7122,
+      "Gradient Boosting": 0.8308,
+      "Voting Regressor": 0.8018,
+      "Stacking Regressor": 0.7884,
+      "Tuned HistGradientBoosting": 0.7827
+    },
+    "Linear Regression": {
+      "Persistence (previous hour)": 0.8715,
+      "Linear Regression": 1.0,
+      "HistGradientBoosting": 0.9132,
+      "Random Forest": 0.9128,
+      "Extra Trees": 0.9295,
+      "AdaBoost": 0.9028,
+      "Gradient Boosting": 0.9667,
+      "Voting Regressor": 0.9451,
+      "Stacking Regressor": 0.9246,
+      "Tuned HistGradientBoosting": 0.9229
+    },
+    "HistGradientBoosting": {
+      "Persistence (previous hour)": 0.7727,
+      "Linear Regression": 0.9132,
+      "HistGradientBoosting": 1.0,
+      "Random Forest": 0.9672,
+      "Extra Trees": 0.965,
+      "AdaBoost": 0.8623,
+      "Gradient Boosting": 0.9562,
+      "Voting Regressor": 0.9886,
+      "Stacking Regressor": 0.9961,
+      "Tuned HistGradientBoosting": 0.9882
+    },
+    "Random Forest": {
+      "Persistence (previous hour)": 0.7656,
+      "Linear Regression": 0.9128,
+      "HistGradientBoosting": 0.9672,
+      "Random Forest": 1.0,
+      "Extra Trees": 0.9739,
+      "AdaBoost": 0.8591,
+      "Gradient Boosting": 0.9467,
+      "Voting Regressor": 0.9855,
+      "Stacking Regressor": 0.9834,
+      "Tuned HistGradientBoosting": 0.9663
+    },
+    "Extra Trees": {
+      "Persistence (previous hour)": 0.7815,
+      "Linear Regression": 0.9295,
+      "HistGradientBoosting": 0.965,
+      "Random Forest": 0.9739,
+      "Extra Trees": 1.0,
+      "AdaBoost": 0.8762,
+      "Gradient Boosting": 0.9528,
+      "Voting Regressor": 0.9781,
+      "Stacking Regressor": 0.974,
+      "Tuned HistGradientBoosting": 0.9633
+    },
+    "AdaBoost": {
+      "Persistence (previous hour)": 0.7122,
+      "Linear Regression": 0.9028,
+      "HistGradientBoosting": 0.8623,
+      "Random Forest": 0.8591,
+      "Extra Trees": 0.8762,
+      "AdaBoost": 1.0,
+      "Gradient Boosting": 0.9063,
+      "Voting Regressor": 0.8892,
+      "Stacking Regressor": 0.8632,
+      "Tuned HistGradientBoosting": 0.8666
+    },
+    "Gradient Boosting": {
+      "Persistence (previous hour)": 0.8308,
+      "Linear Regression": 0.9667,
+      "HistGradientBoosting": 0.9562,
+      "Random Forest": 0.9467,
+      "Extra Trees": 0.9528,
+      "AdaBoost": 0.9063,
+      "Gradient Boosting": 1.0,
+      "Voting Regressor": 0.9823,
+      "Stacking Regressor": 0.9661,
+      "Tuned HistGradientBoosting": 0.966
+    },
+    "Voting Regressor": {
+      "Persistence (previous hour)": 0.8018,
+      "Linear Regression": 0.9451,
+      "HistGradientBoosting": 0.9886,
+      "Random Forest": 0.9855,
+      "Extra Trees": 0.9781,
+      "AdaBoost": 0.8892,
+      "Gradient Boosting": 0.9823,
+      "Voting Regressor": 1.0,
+      "Stacking Regressor": 0.9962,
+      "Tuned HistGradientBoosting": 0.9878
+    },
+    "Stacking Regressor": {
+      "Persistence (previous hour)": 0.7884,
+      "Linear Regression": 0.9246,
+      "HistGradientBoosting": 0.9961,
+      "Random Forest": 0.9834,
+      "Extra Trees": 0.974,
+      "AdaBoost": 0.8632,
+      "Gradient Boosting": 0.9661,
+      "Voting Regressor": 0.9962,
+      "Stacking Regressor": 1.0,
+      "Tuned HistGradientBoosting": 0.9896
+    },
+    "Tuned HistGradientBoosting": {
+      "Persistence (previous hour)": 0.7827,
+      "Linear Regression": 0.9229,
+      "HistGradientBoosting": 0.9882,
+      "Random Forest": 0.9663,
+      "Extra Trees": 0.9633,
+      "AdaBoost": 0.8666,
+      "Gradient Boosting": 0.966,
+      "Voting Regressor": 0.9878,
+      "Stacking Regressor": 0.9896,
+      "Tuned HistGradientBoosting": 1.0
+    }
+  },
+  "split_sizes": {
+    "train": 22859,
+    "validation": 4898,
+    "test": 4899
+  },
+  "test_period": [
+    "2010-04-14 05:00:00",
+    "2010-11-26 21:00:00"
+  ]
+}
